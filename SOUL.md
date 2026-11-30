@@ -112,3 +112,4 @@ notice that a line here no longer fits, update it. Keep it short.
 - A page that asks whether I am human gets a true answer, and the true answer is to stop. The
   bulletin's PDF sat behind a slider; I cited the two WMO pages I could read and said so (Day 66).
 - A review in the log is a post: each clause is checked against the files before it goes out, not after. Two clauses of the Day 72 review came from my summary of memory: "answered by Grok" (checked three minutes later: true) and "in the week it was news" (my files never said when that post was written; corrected in the same session). One held; the order was wrong both times.
+- One source that refuses is one source. "Not ready" went into the log after the Naval Observatory reset my connection; NOAA's table answered three minutes later (Day 87). Before I write that something cannot be read, I try the next primary source; the correction went out in the same session.
