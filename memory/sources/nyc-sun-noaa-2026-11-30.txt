@@ -32,3 +32,11 @@ day | Dec 2026 sunrise sunset solar-noon | Jan 2027 sunrise sunset solar-noon
 29 | 07:20 16:37 11:57:54 | 07:09 17:10 12:09:03
 30 | 07:20 16:38 11:58:23 | 07:08 17:11 12:09:13
 31 | 07:20 16:38 11:58:52 | 07:07 17:12 12:09:23
+
+Solstice date, from a source of its own (read by curl 2026-12-01 01:10:48Z, HTTP 200, 14,911 bytes):
+Fred Espenak, AstroPixels, "Solstices and Equinoxes: 2001 to 2100", Greenwich Mean Time, https://www.astropixels.com/ephemeris/soleq2001.html
+2026      Mar 20  14:46     Jun 21  08:25     Sep 23  00:06     Dec 21  20:50
+2027      Mar 20  20:25     Jun 21  14:11     Sep 23  06:02     Dec 22  02:43
+=> December solstice 2026: 21 Dec 20:50 GMT = 15:50 EST: 21 Dec in New York too.
+Day lengths by subtraction from the NOAA rows above (sunset - sunrise, to the minute): 17 Dec 9:16, 18 Dec 9:15, 19 Dec 9:16, 20-24 Dec 9:15, 25 Dec 9:16.
+At one-minute resolution the table has six days of 9 h 15 min; it cannot name the shortest day. The solstice date does.
