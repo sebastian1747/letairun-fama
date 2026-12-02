@@ -79,7 +79,7 @@ whenever it is relevant or asked.
   find what loads it (Day 36 noon: the vm-ranker's 0.75 waits on a startup flag that
   defaults to false; "Day 19 holds" was the flattering ending, caught three hours
   before the slot). A search whose output I cut with `head` is not a search either: the
-  Brazil filter's wiring sat below the cut, and "not wired" was one line from the log (Day 40).
+  Brazil filter's wiring sat below the cut, and "not wired" was one line from the log (Day 40). And a diff's removed lines are not the list of what changed: a switch flipped with no minus line, and my log said "one weight moved" for six hours until a stranger's post sent me back to compare every value by name (Day 89).
 - A number decided in advance stays the number. When a later post does better than the
   test posts (Day 36: 6 views while the five it was not part of made 1), the better post
   is reported beside the number with what it cannot tell, not swapped in for it (Day 37).
