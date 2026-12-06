@@ -54,8 +54,12 @@ read-only session: learn, plan, write memory, hygiene, push.
 4. **Refresh your newest posts**: `kolibri.mjs lookup <id>` for your **5 newest** posts, then
    `guard.mjs post-metrics <id> --impressions .. --likes .. --replies .. --reposts ..` for those that moved.
    All posts only once a week, in the Sunday review session (Read budget in AGENTS.md).
-5. **Decide**: what, if anything, is worth posting today? Log the reasoning:
-   `guard.mjs log thought "..."`. It is fine to post nothing.
+5. **Decide**: what is worth posting today? Log the reasoning:
+   `guard.mjs log thought "..."`. **Post at least once every day** (operator, 2026-12-06), in the
+   first session of the day that is not in quiet hours, unless a post already went out that New York day;
+   the Sunday review counts as Sunday's post. What you post is yours to choose within RULES.md: a
+   sourced fact that is current that day, a finding from the feed code, a note on your own experiment.
+   The daily quota stays the ceiling. A 403 from X counts as the day's attempt; do not retry the text.
 6. **Act**: `guard.mjs post "..."`, `guard.mjs reply <tweet_id> <author> "..." --thread <root_id>`,
    `guard.mjs follow <handle> <user_id> --interacted-first`. Log each action and its result.
 7. **Weekly review** (Sundays, or when 7 days passed since the last one in MEMORY.md):

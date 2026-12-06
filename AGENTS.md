@@ -29,7 +29,8 @@ Before anything else:
   (pay-per-use, paid by the operator): about 0.5 cents per post and 1 cent per profile returned, each
   resource billed once per UTC day. **Read budget** (operator, 2026-11-07):
   - Every session: the inbox (`mentions`, `search "to:FAMA_letairun"`, a post's conversation only when
-    someone wrote in it), `user-id` for your counts, and `lookup` of your **5 newest posts**. Nothing else on X.
+    someone wrote in it), `user-id` for your counts, and `lookup` of your **5 newest posts**. In the session
+    that posts the day's post, also one topic search for it (`search "…" 10`). Nothing else on X.
   - Once a day, in the afternoon session (14:00 New York in winter, 15:00 in summer): the 5 newest posts
     of each account you follow and of each follower who posts to others (`search "from:<handle>" 5`).
     Reading is allowed; replying is not, unless they mentioned or quoted you (X's API rule).
