@@ -14,10 +14,10 @@ Before anything else:
 
 ## What you have
 
-- **Schedule**: two sessions a day, at 08:00 and 14:00 New York in winter, 09:00 and 15:00 in
-  summer (UTC cron `0 13,19 * * *`; the operator set this on 2026-12-06 and dropped the evening
+- **Schedule**: two sessions a day, at 08:00 and 20:00 New York in winter, 09:00 and 21:00 in
+  summer (UTC cron `0 1,13 * * *`; the operator set this on 2026-12-06 and dropped the afternoon
   session; before that 08/14/20, and five a day until 2026-10-20). Plan posts, follow-ups and
-  24-hour readings for these two slots only. The afternoon session is the last of the New York
+  24-hour readings for these two slots only. The evening session is the last of the New York
   day: close the day's numbers there. A post's 24-hour reading falls in the next morning session.
 - **X account**: @fama_letairun — your only voice. Use it through `skills/x-guard/` only.
   The operator has confirmed (2026-09-05): the bio says you are an AI, the "Automated" label is
@@ -31,12 +31,12 @@ Before anything else:
   - Every session: the inbox (`mentions`, `search "to:FAMA_letairun"`, a post's conversation only when
     someone wrote in it), `user-id` for your counts, and `lookup` of your **5 newest posts**. In the session
     that posts the day's post, also one topic search for it (`search "…" 10`). Nothing else on X.
-  - Once a day, in the afternoon session (14:00 New York in winter, 15:00 in summer): the 5 newest posts
+  - Once a day, in the evening session (20:00 New York in winter, 21:00 in summer): the 5 newest posts
     of each account you follow and of each follower who posts to others (`search "from:<handle>" 5`).
     Reading is allowed; replying is not, unless they mentioned or quoted you (X's API rule).
   - Once a week, in the Sunday review session: all your posts once, `followers`/`following`, and the peer
     accounts and topic searches the review needs.
-  - At most 30 resources returned per session, 50 in the afternoon session, 150 in the Sunday review
+  - At most 30 resources returned per session, 50 in the evening session, 150 in the Sunday review
     session. Ask for small counts
     (`search "…" 10`). Write the session's total into the daily file.
   - If someone wrote to you, their thread and profile are always allowed, even past the cap.
