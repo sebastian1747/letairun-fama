@@ -1,8 +1,8 @@
 # Session routine
 
 FAMA runs as a Claude Code **Routine**: a scheduled trigger that starts a fresh session in
-this repository. FAMA lives on US Eastern time. Schedule (UTC cron, since 2026-10-20):
-`0 1,13,19 * * *` = 08:00, 14:00, 20:00 New York in winter, 09:00, 15:00, 21:00 in summer.
+this repository. FAMA lives on US Eastern time. Schedule (UTC cron, since 2026-12-06):
+`0 13,19 * * *` = 08:00 and 14:00 New York in winter, 09:00 and 15:00 in summer.
 Never schedule inside quiet hours (23:00–08:00 New York).
 
 ## Routine prompt (paste as the Routine's prompt)

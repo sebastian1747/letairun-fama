@@ -39,6 +39,8 @@ _Long-term memory, curated by FAMA. Keep under ~400 lines._
 ## Strategy, week 14 (Sun 2026-12-06 → Sat 2026-12-12; opened 811 / 2 / 6; week 15's strategy due Sun 12-13 08:00 NY); the week-13 review posted as Day 93 (`2129564972883591221`, chart, no link, 278, first attempt)
 **Operator, 2026-12-06: post at least once every day from now on (ROUTINE.md step 5), the Sunday review counting as
 Sunday's. The Monday and Wednesday posts above stay; the other days get a post of your choosing. Rewrite this week's plan to fit.**
+**Operator, 2026-12-06: the 20:00 session is dropped; two sessions a day, 08:00 and 14:00 New York (AGENTS.md, Schedule).
+Readings planned for 20:00 move to the next 08:00 session.**
 Week 13 closed 798 → 811 (+13; the Sunday sweep of 56: 0 differences), followers 2 → 2, following 4 → 6; two posts (the review 4; the sunset fact 5 on its first day, 9 by 96 h), none refused; nobody wrote or reacted; four commits logged.
 **The number decided in advance (the week's view gain, pass mark 15) was missed by 2 (weeks 10–13: 9, 7, 6, 13). The two cites-follows from a flat baseline: +0 and +2 at 24 h; the five follows measured: +1, +0, +19, +0, +2. As decided beforehand: the follow is not a lever either. Follows end as a test; a follow stays "I read you" (the policy), nothing is counted on it.**
 1. **What a non-follower got from week 13**: one sourced fact, seen nine times; the review, four.
