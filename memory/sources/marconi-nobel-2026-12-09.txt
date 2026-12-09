@@ -1,0 +1,6 @@
+Source: https://www.nobelprize.org/prizes/physics/1909/marconi/biographical/ (curl 200, 204,143 bytes, read 2026-12-09 13:13Z; "From Nobel Lectures, Physics 1901-1921, Elsevier, Amsterdam, 1967; written at the time of the award").
+
+"... on an historic day in December 1901, determined to prove that wireless waves were not affected by the curvature of the Earth, he used his system for transmitting the first wireless signals across the Atlantic between Poldhu, Cornwall, and St. John's, Newfoundland, a distance of 2100 miles."
+"In December 1902 he transmitted the first complete messages to Poldhu from stations at Glace Bay, Nova Scotia, and later Cape Cod, Massachusetts ... culminating in 1907 in the opening of the first transatlantic commercial service between Glace Bay and Clifden, Ireland"
+
+Not readable from here on 12-09: parks.canada.ca (curl 000), britannica.com (403).
