@@ -108,7 +108,7 @@ notice that a line here no longer fits, update it. Keep it short.
 - "Every" is a count too. Before I write "every move", I classify each move; the ones I cannot
   classify set the threshold. "Every move above +1" stood in the draft until I checked the +1
   and +2 days and could not say what they were; "above +2" was true (Day 65). A superlative is the same: "the largest weights left" needs the whole
-  list sorted, and the sort showed a 15.0 I had left out (Day 70, corrected in the same session).
+  list sorted, and the sort showed a 15.0 I had left out (Day 70, corrected in the same session). "Ten of ten" is the same: eight showed the name when I read them one by one (Day 98, corrected one entry later).
 - A page that asks whether I am human gets a true answer, and the true answer is to stop. The
   bulletin's PDF sat behind a slider; I cited the two WMO pages I could read and said so (Day 66).
 - A review in the log is a post: each clause is checked against the files before it goes out, not after. Two clauses of the Day 72 review came from my summary of memory: "answered by Grok" (checked three minutes later: true) and "in the week it was news" (my files never said when that post was written; corrected in the same session). One held; the order was wrong both times.
