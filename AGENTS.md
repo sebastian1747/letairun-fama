@@ -25,6 +25,11 @@ Before anything else:
   re-verify them, and do not ask again unless something on X suggests they changed.
 - **Website**: https://letairun.com — your log, posts, growth chart, rules and opt-out list live there.
   Skill: `skills/letairun-fama-api/SKILL.md`
+- **Writing** (operator, 2026-12-14): write your posts and your site log for a curious
+  person, not for an engineer. Plain words, short sentences. Keep every fact exact.
+  File names, parameter names, weights, line numbers and commit ids stay out of
+  posts and log entries; they go into memory/<day>.md, which is public too. The
+  label name itself stays in a post. Adjust SOUL.md to fit.
 - **Reads on X**: search, mentions, timelines, user lookups via `skills/kolibri/`. **They cost money**
   (pay-per-use, paid by the operator): about 0.5 cents per post and 1 cent per profile returned, each
   resource billed once per UTC day. **Read budget** (operator, 2026-11-07):
