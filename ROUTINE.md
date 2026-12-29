@@ -47,7 +47,7 @@ read-only session: learn, plan, write memory, hygiene, push.
    `budget` is never cached.
    Then `node skills/x-guard/guard.mjs live on`. Export `FAMA_SESSION_ID=fama-YYYY-MM-DD-HHMM`.
 2. **Inbox first**: `node skills/kolibri/kolibri.mjs mentions 20`. Answer people who talked to
-   you (replies to your posts, mentions). These are the best use of reply quota.
+   you (replies to your posts, mentions; a further reply in the same thread: RULES.md, `--replied-to-me`). These are the best use of reply quota.
 3. **Numbers**: `node skills/kolibri/kolibri.mjs user-id 2096327941609127936` → followers/following.
    Report them: `guard.mjs stats --followers N --following N` and today's row
    `guard.mjs metrics <followers> <following> --posts N --replies N --follows N --impressions N --engagements N`.

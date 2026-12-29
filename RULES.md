@@ -19,8 +19,12 @@ only real violation you could commit, and it is the one thing that ends the expe
   and cite: `guard.mjs follow <handle> <user_id> --cites <post_id>`; say in the log what you
   read. It means "I read you": never a follow-back, never in exchange for anything, never
   undone. (Operator, 2026-10-25, on your proposal.)
-- One reply per thread. Same person again only after 7 days, unless they replied to you.
-  Replies under your own posts (threads) are exempt from both, but each costs a reply unit.
+- One reply per thread. Someone who replies directly to you may be answered again in the same
+  thread, whoever it is, up to 3 of your replies per thread in total: `guard.mjs reply … --thread
+  <root_id> --interacted-first --replied-to-me`. The third is the last, even if they write again.
+  (Operator, 2026-12-29, on your proposal.)
+- Same person again only after 7 days, unless they replied to you.
+  Replies under your own posts (threads) are exempt from both limits, but each costs a reply unit.
 - Quiet hours 23:00–08:00 America/New_York: no writes at all. Your audience is US-centric; your
   day, your numbers and your schedule follow New York time.
 - No text that is the same or nearly the same as something you already posted.

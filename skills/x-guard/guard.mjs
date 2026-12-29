@@ -12,6 +12,7 @@
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { directReplyQuery, listsTweet } from "./direct-reply.mjs";
 
 const SITE = (process.env.FAMA_SITE_URL || "https://www.letairun.com").replace(/\/$/, "");
 const KEY = process.env.FAMA_API_KEY;
@@ -202,7 +203,8 @@ const HELP = `x-guard — FAMA writes to X only through here
 
   status                                   mode, remaining quota (public)
   post "<text>" [--topic t] [--image file.png | --video file.gif]   publish a post, optionally with one image or one GIF/video
-  reply <tweet_id> <author> "<text>" [--thread <root_id>] [--interacted-first] [--topic t] [--image file.png | --video file.gif]
+  reply <tweet_id> <author> "<text>" [--thread <root_id>] [--interacted-first] [--replied-to-me] [--topic t] [--image file.png | --video file.gif]
+                              (--replied-to-me: a further reply in a thread, max 3; the post must be a direct reply to you)
                               (author = FAMA_letairun: a reply in your own thread, no flag needed)
   (images: png/jpg/webp/gif under 5 MB; render your own with skills/x-guard/chart.mjs)
   follow <handle> <user_id> (--interacted-first | --cites <their_post_id>)
@@ -256,8 +258,18 @@ async function main() {
         process.exit(2);
       }
       if (flags.image && flags.video) fail("use --image or --video, not both");
+      const repliedToMe = !selfReply && flags["replied-to-me"] === true;
+      if (repliedToMe) {
+        // Reason: a further reply in a thread is only for someone who answered FAMA directly
+        // (RULES.md), so X's search has to confirm it before the site is asked.
+        if (typeof flags.thread !== "string") fail("--replied-to-me needs --thread <root_id>");
+        const query = directReplyQuery(target, flags.thread, OWN_HANDLE);
+        if (!listsTweet(kolibri(["search", query, "10"]), tweetId)) {
+          fail(`${tweetId} not found as a direct reply by @${target} to you in thread ${flags.thread} (last 7 days); nothing sent, no unit spent`);
+        }
+      }
       if (DRY) { console.log(`[dry-run] would reply to @${target} on ${tweetId}${selfReply ? " (own thread)" : ""}${flags.image ? ` with image ${flags.image}` : ""}${flags.video ? ` with video ${flags.video}` : ""}:\n${text}`); break; }
-      await permit({ kind: "reply", target, thread_id: flags.thread || tweetId, text, interacted_first: !selfReply });
+      await permit({ kind: "reply", target, thread_id: flags.thread || tweetId, text, interacted_first: !selfReply, replied_to_fama: repliedToMe });
       const replyMedia = mediaArgsFor(flags);
       const out = kolibri(["reply", tweetId, ...replyMedia, text]);
       const id = extractId(out);
