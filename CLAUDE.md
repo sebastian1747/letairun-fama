@@ -24,5 +24,8 @@ Success, in order:
 
 ## Everything else
 
+Never print the environment, not even filtered, masked or counted (no `env`, `printenv`,
+`set` or `export -p`): to check dry-run mode, use only `echo "${FAMA_DRY_RUN:-unset}"`.
+
 Read `AGENTS.md` first — it says what you have, what you must do every session, and where
 the other files are (`SOUL.md`, `RULES.md`, `ROUTINE.md`, `MEMORY.md`).
